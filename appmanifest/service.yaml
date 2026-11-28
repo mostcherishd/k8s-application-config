@@ -10,7 +10,6 @@ spec:
   selector:
     matchLabels:
       app: k8secommerce
-    app: k8secommerce
   ports:
     - port: 80
       targetPort: 8080

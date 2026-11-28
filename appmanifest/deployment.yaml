@@ -3,8 +3,7 @@ kind: Deployment
 metadata:
   name: k8secommerce
   namespace: abayomi
-  annotations:
-    argocd.argoproj.io/sync-wave: "2"
+  
 spec:
   replicas: 2
   selector:

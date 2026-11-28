@@ -1,0 +1,20 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: k8secommerce-argo-application
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/mostcherishd/k8s-application-config.git
+    targetRevision: HEAD
+    path: appmanifest
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: abayomi
+  syncPolicy:
+    automated:
+      selfHeal: true
+      prune: true
+    syncOptions:
+      - CreateNamespace=true

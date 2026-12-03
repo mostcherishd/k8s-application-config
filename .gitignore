@@ -1,4 +1,4 @@
 kubeseal
-secrets.yaml
+secret*
 .env
-
+lol*

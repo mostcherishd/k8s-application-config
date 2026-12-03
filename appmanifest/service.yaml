@@ -3,13 +3,13 @@ kind: Service
 metadata:
   name: k8secommerce
   namespace: abayomi
-  
+  labels:
+    app: k8secommerce
 spec:
   type: ClusterIP
   selector:
     app: k8secommerce
-    labels:
-      app: k8secommerce
+    
   ports:
     - port: 80
       targetPort: 8080

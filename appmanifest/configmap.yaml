@@ -5,8 +5,8 @@ metadata:
   namespace: abayomi
   labels:
     app: k8secommerce
-  #annotations:
-    #argocd.argoproj.io/sync-wave: "1"
+  annotations:
+    argocd.argoproj.io/sync-wave: "1"
 data:
   PORT: "8080"
   APP_ENV: production

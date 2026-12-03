@@ -10,7 +10,7 @@ metadata:
 data:
   PORT: "8080"
   APP_ENV: production
-  STORE_NAME: DevScale Store
-  PROMO_BANNER: Free delivery on orders over $500
+  STORE_NAME: SPANNUNG Store
+  PROMO_BANNER: Welcome to Black Friday massive sale! Get 50% off on all products! Use code YOMI50 at checkout. Hurry, offer valid until November 30th!
   CURRENCY_SYMBOL: $
   SESSION_TTL_MINUTES: "60"
